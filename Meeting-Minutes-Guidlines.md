@@ -3,7 +3,7 @@
 Copy and fill out the following template for meeting minutes.  
 The meeting minutes files will follow this naming convention:  
  - `[TeamName]_Sprint#_Meeting#_DDMonthYYYY`
- - 'TCI_Sprint1_Meeting1_27January2025'
+ - `TCI_Sprint1_Meeting1_27January2025`
 
 ````md
 
