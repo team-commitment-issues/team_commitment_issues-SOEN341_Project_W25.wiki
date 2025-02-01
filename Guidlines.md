@@ -1,8 +1,8 @@
-# 📝 Meeting ## Minutes - [Insert Meeting Title]
+# 📝 Meeting Minutes - **[Insert Meeting Title]**
 
-**Date**: [Insert Date]  
-**Time**: [Insert Time]  
-**Location**: [Insert Location]  
+### **Date**: [Insert Date]  
+### **Time**: [Insert Time]  
+### **Location**: [Insert Location]  
 
 ---
 
@@ -17,30 +17,35 @@
 ---
 
 ## **Agenda**  
-1. [Agenda Item 1]  
-2. [Agenda Item 2]  
-3. [Agenda Item 3]  
+- [Agenda Item 1]  
+- [Agenda Item 2]  
+- [Agenda Item 3]  
 
 ---
 
 ## **Discussion**  
-- [Key point discussed #1]  
-- [Key point discussed #2]  
-- [Key point discussed #3]  
+- **[Key Discussion Point #1]**  
+  - [Details about what was discussed]  
+- **[Key Discussion Point #2]**  
+  - [Details about what was discussed]  
+- **[Key Discussion Point #3]**  
+  - [Details about what was discussed]  
 
 ---
 
 ## **Decisions Made**  
-- ✅ [Decision #1]  
-- ✅ [Decision #2]  
-- ✅ [Decision #3]  
+- ✅ **[Decision #1]** – [Brief explanation]  
+- ✅ **[Decision #2]** – [Brief explanation]  
+- ✅ **[Decision #3]** – [Brief explanation]  
 
 ---
 
 ## **Action Items**  
-- 🔹 **[Team Member]** → [Action item to complete] by [Due Date]  
-- 🔹 **[Team Member]** → [Action item to complete] by [Due Date]  
-- 🔹 **[Team Member]** → [Action item to complete] by [Due Date]  
+| **Task** | **Assigned To** | **Due Date** |  
+|----------|---------------|-------------|  
+| [Task 1] | [Team Member] | [Date] |  
+| [Task 2] | [Team Member] | [Date] |  
+| [Task 3] | [Team Member] | [Date] |  
 
 ---
 
@@ -51,12 +56,19 @@
 
 ---
 
-### ✅ **Usage Instructions:**  
-- Replace **[Insert Text]** with relevant meeting details.  
-- Maintain consistency by following this format for **all sprint meetings**.  
-- Ensure that **each meeting is well-documented** in your GitHub repository.  
-- Name each file in this format:  
-  - `TCI#_Sprint#_Meeting#_Date.md`  
-  - Example: `TCI_Sprint1_Meeting1_1January2025.md`  
+## **How to Use This Template in GitHub Wiki**
+1. **Go to your repository’s Wiki section** on GitHub.  
+2. **Click "New Page".**  
+3. **Paste this template and replace placeholders** with actual meeting details.  
+4. **Save the page** with a proper name, like:  
+   - `TCI_Sprint1_Meeting1_27Jan2025`  
+ 
 
-📌 **This ensures your meeting minutes are clear, structured, and GitHub-compatible!** 🚀  
+---
+
+### **✅ Why This Template?**  
+✔ **Fully GitHub Wiki Compatible** (uses proper Markdown formatting)  
+✔ **Easy to Read & Navigate**  
+✔ **Structured & Professional**  
+✔ **Ensures Clear Documentation**  
+
