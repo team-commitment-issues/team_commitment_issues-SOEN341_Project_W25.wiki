@@ -5,6 +5,7 @@ git clone https://github.com/team-commitment-issues/team_commitment_issues-SOEN3
 ```
 
 ## Step 2: Installing MongoDB
+### Step 2.1: Installing Community Edition
 To use the database for the application, you will need to install MongoDB. For Windows user:
 1. Download the MongoDB installer from the [official MongoDB website](https://www.mongodb.com/try/download/community).
 2. Run the installer and follow the installation instructions.
@@ -13,6 +14,10 @@ To use the database for the application, you will need to install MongoDB. For W
 C:\Program Files\MongoDB\Server\5.0\bin\mongod.exe
 ```
 **Note:** Adjust the path with your MongoDB location.
+
+### Step 2.2: Installing MongoDB Shell
+1. Download the installer from the [official MongoDB website](https://www.mongodb.com/try/download/shell).
+2. Run the installer and follow the installation instructions.
 
 ## Step 3: Navigate to the Project Directory
 ```bash
